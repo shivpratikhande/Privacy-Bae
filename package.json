@@ -1,0 +1,30 @@
+{
+  "name": "privacy-bae",
+  "version": "1.0.0",
+  "description": "End-to-end cross-chain private payment router with TypeScript SDK",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "clean": "rm -rf node_modules packages/*/node_modules",
+    "install:all": "npm install",
+    "build:contracts": "npm run build --workspace=packages/contracts",
+    "build:sdk": "npm run build --workspace=packages/sdk",
+    "build:relayer": "npm run build --workspace=packages/relayer",
+    "build:frontend": "npm run build --workspace=packages/frontend",
+    "build": "npm run build:contracts && npm run build:sdk && npm run build:relayer && npm run build:frontend",
+    "dev:relayer": "npm run dev --workspace=packages/relayer",
+    "dev:frontend": "npm run dev --workspace=packages/frontend",
+    "deploy:source": "npm run deploy:source --workspace=packages/contracts",
+    "deploy:dest": "npm run deploy:dest --workspace=packages/contracts",
+    "test:contracts": "npm run test --workspace=packages/contracts"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

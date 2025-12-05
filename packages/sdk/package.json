@@ -1,0 +1,30 @@
+{
+  "name": "@privacy-bae/sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for Privacy-Bae cross-chain private payments",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "privacy",
+    "cross-chain",
+    "payments",
+    "ethereum",
+    "blockchain"
+  ],
+  "dependencies": {
+    "ethers": "^6.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
